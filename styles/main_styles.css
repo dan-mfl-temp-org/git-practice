@@ -2,7 +2,13 @@ body{
     background-color: linen;
     color: maroon;
 }
+
 li {
     color: darkgreen;
     font-weight: bold;
+}
+
+footer{
+    font-size: small;
+    color: grey;
 }
